@@ -1,0 +1,53 @@
+### Exclude IDE's
+#PhpStorm
+/.idea
+#VSCode
+/.vscode
+*.code-workspace
+#Nova
+/.nova
+
+## Bitrix
+/bitrix/
+/bitrix
+/upload/
+/upload
+/.htaccess
+/web.config
+
+# Composer && NPM
+/node_modules
+/local/vendor/
+/local/vendor
+
+#Robots
+/robots.txt
+
+# Trash Files
+.well-known
+/tmp
+/*.sql
+/*.txt
+/*.xml
+*.log
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.gz
+*.swp
+*.DS_Store*
+*.log.txt*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# logs
+/local/logs
+/local/logs/
+
+# Other
+yandex_*.html
+/dev.php
+/dev*.php

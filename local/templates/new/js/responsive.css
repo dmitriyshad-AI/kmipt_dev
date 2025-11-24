@@ -1,0 +1,482 @@
+    .what .more {
+        margin-top:40px;
+}
+
+@media (max-width: 1195px) {
+
+    .top, .menu, .head, .block-grey, .block-white, .what, .form, .footer, .school, .lessons-kurses-lite, .lessons-kurses {
+        min-width: 304px;
+    }
+    .content {
+        width: 100%;
+    }
+    .menu ul li a {
+        padding: 12px 10px;
+    }
+    .block-title, .block-title-about {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .block-title, .block-title-about {
+        padding-top: 40px!important;
+    }
+    .block-content, .block-content-about {
+        padding-top:60px!important;
+    	padding-top:20px!important;
+    }
+    .block-title .line, .block-title-about .line {
+        width: 100px;
+        margin: 15px auto;
+        margin-bottom: 30px;
+    } 
+    .block-content, .block-content-about {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+    .news .list, .gallery-list {
+        text-align: center;
+    }
+    .block-content .review {
+        text-align: left;
+    }
+    .news .new {
+        margin-bottom: 30px;
+    }
+    .block-content .part {
+        float: none;
+    }
+    .block-content .part .txt {
+        text-align: left;
+    }
+    .items-list{
+        text-align: center;
+    }
+    .what .more {
+        margin-top:40px;
+        text-align: center;
+    }
+    .star {
+        display: none;
+    }
+    .block-content .part {
+        height: auto; 
+    }
+    .block-content .part .image {
+        margin-top: 20px;
+    }
+    .footer .contacts .item {
+        min-width: 285px;
+        background: none;
+        text-align: centr;
+    }
+    .footer {
+        padding-bottom: 30px;
+    }
+    .left h1 {
+        font-size: 40px;
+        padding-top: 20vh;
+    }
+    .parts .part {
+        height: auto;
+    }
+    .parts .part .image {
+        width: 20%;
+        min-width: 260px;
+    }
+    .parts .part .txt {
+        width: calc(100% - 307px);
+        padding-bottom: 0px;
+    }
+    .parts .part .txt p {
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .lessons-kurses-lite h2 {
+        text-align: center;
+    }
+    .lessons-kurses-lite p {
+        text-align: center;
+        max-width: 100%;
+    }
+    .b-right .item p {
+        max-width: 300px;
+    }
+    .callback .list .item {
+        margin-bottom: 0px;
+    }
+    .callback .list .item p {
+        display: block;
+    }
+    .counter .item {
+        margin-bottom: 20px;
+    }
+    .counter, .pay {
+        text-align: center;
+        padding-top: 30px;
+    }
+    .pay .item {
+        margin-bottom: 20px;
+        border-right: 0px!important;
+    }
+}
+@media all and (max-width: 1116px) {
+    .vnz, .best {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+    .best p {
+        background: none;
+        padding-lefT: 0px;
+    }
+    .winner .w-left {
+        display: block;
+        text-align: center;
+    }
+    .winner .w-right {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding-top: 30px;
+    }
+    .lessons-kurses-lite .list .item {
+        display: block;
+        width: 500px;
+        text-align: left;
+        margin-bottom: 30px;
+    }
+    .b-left .item, .b-right .item {
+        width: 500px;
+        margin-bottom: 20px;
+    }
+    .school .titles .t-left {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding-bottom: 70px;
+    }
+     .school .titles .t-center {
+        display: none;
+    }
+     .school .titles .t-right {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+    .sum {
+        padding-top: 50px;
+    }
+    .school {
+        margin-top: 0px;
+    }
+}
+@media all and (max-width: 880px) {
+    .toogle-content .contact-info, .toogle-content .info {
+        width: 100%;
+    }
+    .toogle-content .photos {
+        width: 100%;
+        text-align: center;
+    }
+    
+    
+    body .block-content .part{
+	height: auto
+    }
+    
+}
+@media all and (max-width: 850px) {
+    .b-left, .b-right {
+        width: 92%;
+    }
+    .block-content-about .list {
+        text-align: center;
+    }
+    .top {
+        min-height: 91px;
+        height: auto;
+    }
+    .top .logo {
+        display: block;
+        float: none;
+    }
+
+    .top .contacts {
+        display: block;
+        float: none;
+        padding-bottom: 10px;
+        text-align: center;
+    }
+    .menu {
+        height: auto;
+        padding-bottom: 10px
+    }
+    .sum {
+        padding-bottom: 30px;
+    }
+    .b-left .item, .b-right .item {
+        width: 100%;
+    }
+    .b-right .item p {
+        padding: 0px;
+    }
+}
+@media all and (max-width: 748px) {
+    .toogle .name {
+        padding: 20px;
+    	max-width: 240px;
+    }
+    .head .right {
+        display: block;
+        width: calc(100% - 40px);
+        height: auto;
+        padding-bottom: 20px;
+        margin-top: 40px;
+        padding: 13px;
+    }
+    .head .right h3 {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .head .left {
+        display: block;text-align: center;
+    }
+    .head {
+        height: auto;
+        padding-bottom: 25px;
+    }
+    .right input, .right select{
+        display: inline-block;
+        margin-lefT: 10px;
+        margin-right: 10px;
+    }
+    .left h1 {
+        padding-top: 60px;
+    }
+    .b-left img {
+        margin-top: 40px;
+    }
+    .b-right img {
+        margin-bottom: 40px;
+    }
+    .b-left .item:first-child p, .b-right .item:first-child p {
+        padding-top: 0px;
+    }
+    
+    
+    div.photo-page-main #photo-main-page-right{
+	    display: none;
+    }
+    ul.photo-album-list-first-photos{
+	padding:0;
+    }
+    
+    
+}
+@media all and (max-width: 500px) {
+    .toogle .name {
+        max-width: 210px;
+    }
+}
+@media all and (max-height: 400px) {
+    body .photo-prev-slide span,
+    body .photo-next-slide span{
+		top:50%
+    }
+} 
+@media all and (max-width: 684px) { 
+
+	/* body .arcticmodal-container{
+        position: absolute;
+            height: auto;
+    } */
+	
+	.detail_picture{
+	max-width:100%;
+		    height: auto;
+	}
+    .vnz img {
+        width: 90%;
+    }
+    .lessons-kurses-lite .list .item {
+        width: 100%;
+    }
+    .lessons-kurses-lite .list .item {
+        text-align: center;
+    }
+    .lessons-kurses-lite .list .item img {
+        display: block;
+    }
+    .lessons-kurses h2 {
+        font-size: 30px;
+    }
+    .winner .w-left h2{
+        font-size: 22px;
+    }
+    .b-left .item, .b-right .item{
+        text-align: center;
+        width:  100%;
+    }
+    .b-left, .b-right {
+        margin-lefT: auto;
+        text-align: center;
+        margin-right: 0px;
+    }
+    .b-left .item p {
+        padding-right: 0;
+        width: 100%;
+    }
+    .school .titles {
+        width: 96%;
+    }
+    
+    
+    
+    body .photo-main{
+		min-width: auto;
+    }
+    
+    body .photo-image{
+		 height:auto
+    }
+    body .photo-footer{
+	display:none;
+    }
+    
+
+}
+@media all and (max-width: 522px) { 
+    .parts .part .image {
+        width: 100%;
+        text-align: center;
+        padding-top: 20px;
+    }
+    .parts .part .txt {
+        width: calc(100% - 43px);
+    }
+}
+@media all and (max-width: 450px) {
+    .gallery-list .item {
+        margin: 0 auto;
+        margin-bottom: 30px;
+    }
+    .toogle .name {
+        max-width: 150px;
+padding-left: 5px;
+    padding-right: 5px;
+    }
+    .toogle-content .photo img {
+        width: 200px;
+    }
+    .counter .item .txt span {
+        font-size: 13px;
+    }
+    .counter .item .type {
+        width: 140px;
+    }
+    .counter .item {
+        width: 270px;
+    }
+    .counter .item .txt {
+        width: 80px;
+    }
+    .counter .item .type {
+        margin-left: 0px;
+        floaT: left;
+    }
+    .counter .item:nth-child(2) {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .best b {
+        font-size: 60px;
+    }
+    .best p b {
+        font-size: 29px;
+    }
+    .best p span {
+        font-size: 29px;
+    }
+    .winner .w-right img{
+        max-width: 340px;
+        width: 90%;
+    }
+    .lessons-kurses-lite h2 {
+        font-size: 20px;
+    }
+    .winner .w-left h3 {
+        font-size: 15px;
+    }
+    .winner .w-left p {
+        font-size: 14px;
+    }
+    .menu ul li {
+/*         display: block; */
+    }
+    .menu .content{
+	padding:0;
+    }
+    .top .logo {
+        width: 100%;
+        text-align: center;
+    }
+    .top .logo img {
+/*         width: 282px; */
+        height: auto;
+        padding-top: 5px;
+        display: inline;
+        margin-left: auto;
+        position: inherit;
+    }
+    .left h1 {
+        font-size: 23px!important;
+    }
+    .left h2 {
+        padding-bottom: 50px;
+    }
+    .block-content .part .txt p {
+        height: auto;
+    }
+    .block-content .part .txt{
+        padding-bottom: 0px;
+    }
+    .head .content {
+        padding-left: 0px;
+    }
+    .what .txt {
+        font-size: 13px;
+    }
+    .what .quote {
+        margin-bottom: 50px;
+    }
+    .top .contacts .contact {
+        padding-left: 10px;
+    	    padding-top: 2px;
+    }
+    .sort select {
+        margin-bottom: 15px;
+    }
+    .reviews .review p {
+        font-size: 11px;
+    }
+    .block-content-about {
+        min-width: 294px;
+    }
+    
+    
+    .logo .t {
+	    width: auto
+    }
+.logo .t1{
+	font-size: 23px;
+	text-align: left;
+}
+.logo .t2{
+	font-size: 9px;
+}
+    
+    
+}

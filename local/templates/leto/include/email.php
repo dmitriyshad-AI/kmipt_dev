@@ -1,0 +1,1 @@
+<a href="mailto:edu@kmipt.ru">edu@kmipt.ru</a>

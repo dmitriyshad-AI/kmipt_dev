@@ -1,0 +1,45 @@
+/* Left menu*/
+ul.left-menu
+{
+	list-style:none;
+	margin:0; padding:0;
+	margin-bottom:8px;
+	position: relative; /*IE bug*/
+}
+
+ul.left-menu li
+{
+	padding: 10px 16px;
+	background:#FFF; /* url(images/left_menu_bg.gif) top repeat-x;*/
+        border-bottom: 1px solid #ccc;
+}
+
+ul.left-menu li a
+{
+	font-size:100%;
+	color:#1a3049;
+	font-weight:bold;
+	text-decoration:none;
+}
+
+ul.left-menu li a:visited
+{
+	color:#1a3049;
+}
+
+ul.left-menu li a:hover
+{
+	color:#0072c0;
+}
+
+
+ul.left-menu li a.selected:link,
+ul.left-menu li a.selected:visited,
+ul.left-menu li a.selected:active,
+ul.left-menu li a.selected:hover
+{
+	color:#0072c0;
+}
+
+
+

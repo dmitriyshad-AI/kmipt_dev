@@ -1,0 +1,451 @@
+.menu ul li a{
+	    text-transform: uppercase;
+}
+
+
+.img_center{
+	text-align:center
+}
+
+
+.height_fix_news{
+	height: 170px;
+	
+	/*новости на главной?*/
+	overflow: hidden;
+}
+
+.block-white.items .items-list .this_block-white_bg{
+	background-position: center 20px;
+/*     background-size: 110px; */
+}
+
+
+.block-grey.kurses .block-content .part .txt p {
+	height: 82px;
+	overflow: hidden;
+	margin-bottom:12px
+}
+
+.star{
+	background-size: 39px;
+}
+
+.content .parts .part .txt .p {
+    overflow: hidden;
+height: 85px;
+    margin-bottom: 10px;	
+}
+
+
+.right h3{
+    padding-bottom: 70px;
+}
+
+
+
+.mess_before_form{
+color:#fff;
+padding-bottom: 20px;
+}
+
+.modal .mess_before_form{
+    font-family: oss;
+/*     font-size: 25px; */
+    color: #1a3049;
+}
+
+.reviews .review p {
+ 
+    min-height: 66px;
+	
+}
+
+
+
+form{
+	display: inline;
+}
+
+
+
+
+.parts .part{
+	overflow: hidden;
+}
+.top .logo {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin: 0;
+}
+.top .logo .slogan {
+	font-size: 14px;
+	color: #000;
+}
+.top .logo .slogan strong {
+	font-weight: 700;
+	color: #2878D0;
+}
+@media (max-width: 450px) {
+	.top .logo {
+		width: auto !important;
+		float: left !important;
+	}
+	.top .contacts .contact {
+		padding: 0 !important;
+	}
+	.top .contacts .contact a {
+		display: block;
+		position: relative;
+		width: 32px;
+		height: 32px;
+		background: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M23.4622 19.8925L20.4004 18.057C19.9308 17.7709 19.3218 17.8551 18.9392 18.2589C18.6435 18.5621 18.3649 18.8817 18.0692 19.1849C17.7213 19.5551 17.13 19.6393 16.695 19.3703C15.9644 18.9323 15.0945 18.3095 14.2415 17.4513C13.3539 16.5589 12.7449 15.6664 12.3099 14.9259C12.0835 14.5221 12.1705 14.017 12.5185 13.6967L13.5801 12.7707C13.9627 12.434 14.0497 11.8954 13.8234 11.4574L12.2399 8.61237C11.9096 8.0231 11.1613 7.8212 10.5693 8.17435H10.5516C8.42988 9.43707 7.24659 11.1035 8.53444 14.2526C9.26505 16.0376 10.5353 18.0743 12.4838 19.9769C14.3452 21.7954 15.7895 22.6879 17.4601 23.4284C19.9137 24.5227 21.7752 23.9506 22.9584 22.5195C23.2194 22.1827 23.4981 21.8631 23.7591 21.5264C24.1757 21.0035 24.0364 20.2459 23.4621 19.8928L23.4622 19.8925Z' fill='%232878D0'/%3E%3Crect x='1' y='1' width='30' height='30' rx='15' stroke='%232878D0' stroke-width='2'/%3E%3C/svg%3E%0A") center center no-repeat;
+		font-size: 0;
+		text-indent: -9999px;
+	}
+}
+@media (max-width: 850px) {
+	.top .contacts {
+		padding-bottom: 0 !important;
+	}
+}
+@media (max-width: 992px) {
+	.logo .slogan {
+		display: none;
+	}
+}
+body .parts .part .image {
+
+    width: 257px;
+} 
+
+body .parts.parts_publication .part .txt {
+    max-width: 100%; 
+} 
+
+body .parts.parts_publication,
+body .parts.parts_publication .part .txt p{
+	    height: auto;
+}
+
+.center { 
+	font-family: "osr"; /* Измененно с orb */
+}
+.center b, .center strong {
+	font-family: "osb"; /* Добавлено */
+}
+
+.center table {
+	border-collapse: collapse;
+}
+.center table td,
+.center table th {
+	padding: 5px 10px;
+}
+
+body .menu {
+    
+    height: auto;
+}
+
+
+
+.top .contacts .contact p a{
+	color:#000;
+	text-decoration:none;
+	white-space: nowrap;
+}
+.footer .contacts .phones p a{
+		color:#fff;
+	text-decoration:none;
+	
+}
+
+
+.best_n{
+    width: 38%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 40px;	
+	
+}
+
+.phone_contact{}
+.phone_contact_table{
+	    margin: initial;
+}
+.phone_contact_table td{
+	vertical-align:top;
+	padding-right: 10px;
+	
+}
+.best_n p{
+	padding-left: 20px;
+	color: #0072c0;
+}
+
+
+.toogle:hover{
+	cursor:pointer
+}
+.toogle:hover .name{
+	color: #000;
+}
+.toogle:hover .toogle-content{
+	    cursor: default;
+}
+.reviews .review .txt.hidden{
+    max-height: 98px;
+    overflow: hidden;
+}
+
+.review .open_full_rewiew{
+	display: none; 
+    padding-lefT: 98px;
+
+    font-family: "oss";
+    font-size: 13px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+.toogle-content img{
+	    max-width: 100%;
+}
+
+body .show_by_mobile{
+	display:none;
+}
+
+.scroll_superstar_ACTIVE .ss_scroll .content{
+	padding-top:92px;
+}
+
+
+
+.block-grey.kurses .image img{
+	width: 170px;
+	
+}
+
+
+.block-grey.kurses.mainpage .image img{
+    width: auto;
+    max-height: 177px;
+	max-width: 228px;
+}
+
+.scroll_superstar_ACTIVE .ss_scroll{
+	    overflow: hidden;
+}
+
+@media (max-height: 800px){
+	
+	.head{
+		overflow: hidden;
+	}
+	
+	.scroll_superstar_ACTIVE .ss_scroll .content.padd_top_height{
+		padding-top:10px;
+	}
+	
+	body .kurses .block-content {
+	    padding-top: 35px;
+	}	
+	
+	body .block-grey.kurses .block-content .part .txt p {
+   	 height: 50px;
+	}
+	body .block-content .part {
+    	box-shadow: 0px 0px 5px #ccc;
+    	height: 196px;
+	}
+	
+	body .lessons-kurses .items .item{
+	margin-bottom: 20px;
+	}
+	body .lessons-kurses h2{
+	font-size: 37px;
+		margin-bottom: 80px;
+	}
+	body .lessons-kurses .items .item img{
+	max-height: 120px;
+	}
+	body .lessons-kurses .items .item p{
+	margin-top: 10px;
+	}
+	
+	
+	
+	
+	.lessons-kurses-lite p{
+	    margin-bottom: 50px;
+	}
+	
+	
+	
+	.vnz img{
+		width: 500px;
+	}
+	
+	
+	
+	body .items-list .item{
+		width: 200px;
+	    height: 180px;	
+		overflow: hidden;
+	}
+	body .items-list .item span {
+	    max-width: 150px;
+	    padding-top: 133px;
+	}
+	body .items-list .item:nth-child(12) a {
+    	background-position: -635px -413px;	
+	}
+}
+
+.fixed.active .top {  
+	height: 51px;
+	min-height: unset;
+}
+.fixed.active .top .logo img {
+	height: 40px;
+	width: auto;
+}
+@media (max-width: 1116px){
+	.best_n {
+	    width: 100%;
+	    display: block;
+	    text-align: center;
+	}
+	.best p {
+    	font-size: 20px;
+	}	
+}
+@media (max-width: 855px) {
+	body .show_by_mobile{
+		display:block
+	}
+	body .hidden_by_mobile{
+		display:none;
+	}
+}
+@media (max-width: 854.98px) {
+	.fixed_zaglushka{
+		height: 91px;
+	}
+	.fixed.active .top {
+		position: fixed;
+		top: 0;
+		z-index: 20;
+	}
+}
+@media (min-width: 855px) {
+	.fixed_zaglushka{
+		height:133px;
+	}
+	.fixed.active{
+		position: fixed;
+	    top: 0;
+	    width: 100%;
+	    background-color: #fff;
+	    border-bottom: 2px solid #eaeff2;
+		    z-index: 20;
+	}
+	.fixed.active .top .t{
+		padding-top: 0;
+	}
+	.fixed.active .top .t1{
+		font-size: 21px;
+	}		
+	.fixed.active .top .t2{
+		font-size: 9px;      
+		line-height: 10px;
+	}
+	.fixed.active .top .contacts .contact{
+		padding-top: 5px;
+	}
+	
+	.fixed.active .top .contacts .contact .address,
+        .fixed.active .top_auth_block {
+	display:block
+	}
+	
+}
+@media (max-width: 450px) {
+	.top .contacts .contact .address {
+		display: none;
+	}
+}
+
+
+
+
+.btn_left_menu_wrap {
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.btn_left_menu {
+    text-align: left;
+    padding: 10px 20px;
+    color: #fff;
+    background: #a1b0c2;
+    width: 20%;
+    margin: 0;
+    box-sizing: border-box;
+}
+.btn_show {display: none;}
+
+
+
+.personal_wrapper {  
+    display: flex;
+    justify-content: space-between;
+}
+
+.personal_wrapper .personal_side { width: 20%;  margin-right: 3%; border: 1px solid gray; }
+.personal_wrapper .personal_content { width: 78%; border: 1px solid green; }
+
+.personal_wrapper .personal_content.full_width {width: 100%!important;}
+
+@media (max-width: 1024px) {
+    .personal_wrapper .personal_side { width: 30%; margin-right: 3%;  }
+    .personal_wrapper .personal_content { width: 67%;  }
+}
+
+@media (max-width: 1024px) {
+    .personal_wrapper { flex-direction: column;}
+    .personal_wrapper .personal_side { width: 100%; margin: 0 0 20px;  }
+    .personal_wrapper .personal_side li {display: inline-block; border-right: 1px solid #ccc;   }
+    
+    .personal_wrapper .personal_content { width: 100%;  }
+}
+
+
+
+.btn_to_cart {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #fff;
+    background: #f03226;
+    border-radius: 5px;
+}
+
+
+
+.arcticmodal-container_i2 .g-recaptcha>div{
+margin-left: -10px;
+}
+
+
+
+@media ( min-width: 768px ) {
+	body .head.ss_scroll .right h3{
+	    padding-top: 102px;
+	    padding-bottom: 70px;
+	}
+}

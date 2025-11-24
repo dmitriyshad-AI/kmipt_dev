@@ -1,0 +1,16 @@
+.custom-form {
+	padding: 40px;
+}
+
+.custom-form .form-group {
+	margin-bottom: 30px;
+}
+
+.custom-form label {
+	display: block;
+	margin-bottom: 10px;
+}
+
+.custom-form .form-label {
+	font-weight: 700;
+}

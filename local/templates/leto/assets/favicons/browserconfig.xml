@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+    <msapplication>
+        <tile>
+            <square150x150logo src="/local/templates/leto/assets/favicons/mstile-150x150.png"/>
+            <TileColor>#195cc7</TileColor>
+        </tile>
+    </msapplication>
+</browserconfig>

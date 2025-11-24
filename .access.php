@@ -1,0 +1,10 @@
+<?
+$PERM["/"]["6"]="W";
+$PERM["/"]["*"]="R";
+$PERM["upload"]["6"]="W";
+$PERM["upload"]["5"]="R";
+$PERM["index.php"]["*"]="X";
+$PERM["video"]["*"]="R";
+$PERM["pay_test.php"]["*"]="D";
+$PERM["online"]["*"]="R";
+?>

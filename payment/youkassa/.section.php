@@ -1,0 +1,6 @@
+<?
+$sSectionName = "ЮКасса";
+$arDirProperties = Array(
+
+);
+?>

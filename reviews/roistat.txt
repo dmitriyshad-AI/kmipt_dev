@@ -1,0 +1,31 @@
+Array
+(
+    [PHPSESSID] => CRd7xdZudB6fhz08D0KwP3CQ44nrQm5r
+    [BITRIX_SM_GUEST_ID] => 1087250
+    [BITRIX_SM_LAST_ADV] => 7_Y
+    [tmr_lvid] => 2f73500ce7ffa5eb02bf54e7c10ccfb8
+    [tmr_lvidTS] => 1661429078597
+    [_ym_uid] => 1661429079423086497
+    [_ym_d] => 1661429079
+    [roistat_visit] => 367588
+    [roistat_first_visit] => 367588
+    [roistat_visit_cookie_expire] => 1209600
+    [_ym_isad] => 2
+    [_ga] => GA1.2.885511104.1661429079
+    [_gid] => GA1.2.792013534.1661429079
+    [BX_USER_ID] => 40e8070771820c0f995c524d4bfe422b
+    [_fbp] => fb.1.1661429079550.835295456
+    [roistat_marker] => seo_yandex_
+    [roistat_marker_old] => seo_yandex_
+    [___dc] => e8b432cd-56be-4451-b744-8885466c64d3
+    [roistat_call_tracking] => 1
+    [roistat_emailtracking_email] => null
+    [roistat_emailtracking_tracking_email] => null
+    [roistat_emailtracking_emails] => []
+    [roistat_cookies_to_resave] => roistat_ab,roistat_ab_submit,roistat_visit,roistat_marker,roistat_marker_old,roistat_call_tracking,roistat_emailtracking_email,roistat_emailtracking_tracking_email,roistat_emailtracking_emails
+    [_ym_visorc] => w
+    [BITRIX_CONVERSION_CONTEXT_s1] => {"ID":3,"EXPIRE":1661461140,"UNIQUE":["conversion_visit_day"]}
+    [BITRIX_SM_LAST_VISIT] => 25.08.2022 16:17:50
+    [tmr_detect] => 0|1661433473769
+    [tmr_reqNum] => 18
+)

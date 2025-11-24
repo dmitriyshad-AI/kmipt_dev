@@ -1,0 +1,137 @@
+Array
+(
+    [PHPSESSID] => hHfBsRIw3RULsed21tpLOGERBH43bn2z
+    [BITRIX_SM_GUEST_ID] => 1087344
+    [tmr_lvid] => 6691393bc673e82304bce3a91a550778
+    [tmr_lvidTS] => 1661433844427
+    [_ym_uid] => 1661433845455928697
+    [_ym_d] => 1661433845
+    [BX_USER_ID] => 21d70c8969a18a4f2317f98b4195daab
+    [_ym_isad] => 2
+    [_ga] => GA1.2.1585100591.1661433845
+    [_gid] => GA1.2.1294247307.1661433845
+    [_ym_visorc] => w
+    [roistat_visit] => 367665
+    [roistat_first_visit] => 367665
+    [roistat_visit_cookie_expire] => 1209600
+    [roistat_is_need_listen_requests] => 0
+    [roistat_is_save_data_in_cookie] => 1
+    [___dc] => dda24540-c69e-49bf-9c00-d3470ca7f2ab
+    [roistat_call_tracking] => 1
+    [roistat_emailtracking_email] => null
+    [roistat_emailtracking_tracking_email] => null
+    [roistat_emailtracking_emails] => []
+    [roistat_cookies_to_resave] => roistat_ab,roistat_ab_submit,roistat_visit,roistat_call_tracking,roistat_emailtracking_email,roistat_emailtracking_tracking_email,roistat_emailtracking_emails
+    [BITRIX_SM_LAST_VISIT] => 25.08.2022 16:32:03
+    [_gat_gtag_UA_124170449_1] => 1
+    [tmr_detect] => 0|1661434326556
+    [tmr_reqNum] => 12
+)
+file_existsArray
+(
+)
+file_existsArray
+(
+    [bxajaxid] => f6ec861aa764d4a3571d1f689bb15157
+    [AJAX_CALL] => Y
+    [sessid] => 12a6cd58b55e97bfa5546516e6d0941b
+    [WEB_FORM_ID] => 2
+    [form_text_16] => Очные курсы 2022-2023 для школьников
+    [form_text_17] => Тест Ройстат
+    [form_email_18] => testY@roistat.com
+    [form_text_19] => 74991399999
+    [g-recaptcha-response] => 03ANYolqt1O4DzYI7GHLlXqKv_hxQp7wVvGG33y4rHETfyGIV0e35ZkXorUGpsgAZbEXlDIu6aiqOyZuBx1Yb82Dv3CcOq8oinp_qcWht4jvRvYwByrPNBOQU61rixFXnxumCZHWZ_H0LJ45m0BCvdqa4cZ5Voi2tE1a7-T3kaU-f8QJZZjAmg0Jvh_KLRNoQM53ygqziTCQjMIp8Lm8OD7glFT55NYNZBRyZ3XBYXA-BUaxhqPJB8EBUQ7P8aGTk8XKdXwbIDkSU90j6m2Gz3KhcHNC89ViJknkNjGgawErDuGnTuDoevIrlOWNvDyA1wupEbrS99Udln1UrX4PGVjfinq66YIOFrnRixtwm8FWb8gwu3cOpi4t7H2JAqPFYsj0aKv2DWK0R-gkiukHOfU-ZAi5cSvQQ5exsmAah8kk7n8l8DAReo1skUwREnBVVmNmXZikQ3g0PdsBJNyQY3OoJMKPrRwNX0WSDSTqFFWJY20KAJucjO9FpBDnBI_sfWMmDLCNA0rusT1-zRW1x6HLGrmdpdQX1Xyw
+    [captcha_sid] => 013e3218d3e23a399066527e9cc1be76
+    [captcha_word] => EMPTY
+    [web_form_submit] => Отправить
+    [roistat_is_need_listen_requests] => 0
+    [roistat_is_save_data_in_cookie] => 1
+    [PHPSESSID] => KPMF2RvmgdrGTOaNcOAtugAre2yhunaT
+    [BITRIX_SM_GUEST_ID] => 1087344
+    [BITRIX_SM_LAST_VISIT] => 25.08.2022 16:32:37
+    [tmr_lvid] => dea1a93e86564b3a2febcc96f3c35990
+    [tmr_lvidTS] => 1661434358385
+    [_ym_uid] => 1661434358408263046
+    [_ym_d] => 1661434358
+    [_ym_isad] => 2
+    [_ym_visorc] => w
+    [BX_USER_ID] => 5d4cc5dafdac4b0da6d6b030b0d068ca
+    [roistat_visit] => 367676
+    [roistat_first_visit] => 367676
+    [roistat_visit_cookie_expire] => 1209600
+    [_ga] => GA1.2.134390059.1661434359
+    [_gid] => GA1.2.172242083.1661434359
+    [_gat_gtag_UA_124170449_1] => 1
+    [roistat_cookies_to_resave] => roistat_ab,roistat_ab_submit,roistat_visit
+    [___dc] => 8f750e7f-7d85-4312-9257-43dcfe40b32b
+    [tmr_detect] => 0|1661434361278
+    [tmr_reqNum] => 3
+)
+file_existsArray
+(
+    [bxajaxid] => f6ec861aa764d4a3571d1f689bb15157
+    [AJAX_CALL] => Y
+    [sessid] => 12a6cd58b55e97bfa5546516e6d0941b
+    [WEB_FORM_ID] => 2
+    [form_text_16] => Очные курсы 2022-2023 для школьников
+    [form_text_17] => Тест Ройстат
+    [form_email_18] => testY@roistat.com
+    [form_text_19] => 74991399999
+    [g-recaptcha-response] => 03ANYolqu7zCkreTZEjztn5kUEg3CUYEfIW-oAweluysYI3AzmB4EgbuwJjKBlB_tFqUGnwCq3fQtO4JPaNvlCEQpdJ0KYiRyMDtZE_rkyfmBetd1-WQesuuk1A9BR8LMk0rGzQ2FMloHLIojMdw8s6mK3Xy5bo3rRq3zPE8REijuoCVguvs_BaKSXHRq05nwliCaLtJxu3LU-kcjfMplEeyoulVyXEzkpop6rgEl14GFdhRMd5WdyZNzAG0GAQjenAzqMHdrei8U2-GZySvyhtpWoJwTo3iefZCehua5TecZ0yOnnGTHeQNCldSIRlI38jG5Iw7zF1uk3pU8KrC4B3u3rRzuoO5NA5CXTqHD7kzuzRGWp2t-TYRBEOQPc9vdXygor3tidkODqoepFqmKwBcUoqKHlMTrT4B2JLprl_QrNg42tl7mTxYQT6Z-ncJu12qEdz0W7jmQ1VrOGs6SMTY9cT6MjQREuPrKBrRxPgmkDERnzZsoCWX23s7Zh7lJjNkPxbwrhA_fNHZwkXs3_r8pXZneDrjW8vA
+    [captcha_sid] => 1
+    [captcha_word] => EMPTY
+    [web_form_submit] => Отправить
+    [roistat_is_need_listen_requests] => 0
+    [roistat_is_save_data_in_cookie] => 1
+    [PHPSESSID] => KPMF2RvmgdrGTOaNcOAtugAre2yhunaT
+    [BITRIX_SM_GUEST_ID] => 1087344
+    [tmr_lvid] => dea1a93e86564b3a2febcc96f3c35990
+    [tmr_lvidTS] => 1661434358385
+    [_ym_uid] => 1661434358408263046
+    [_ym_d] => 1661434358
+    [_ym_isad] => 2
+    [_ym_visorc] => w
+    [BX_USER_ID] => 5d4cc5dafdac4b0da6d6b030b0d068ca
+    [roistat_visit] => 367676
+    [roistat_first_visit] => 367676
+    [roistat_visit_cookie_expire] => 1209600
+    [_ga] => GA1.2.134390059.1661434359
+    [_gid] => GA1.2.172242083.1661434359
+    [_gat_gtag_UA_124170449_1] => 1
+    [roistat_cookies_to_resave] => roistat_ab,roistat_ab_submit,roistat_visit
+    [___dc] => 8f750e7f-7d85-4312-9257-43dcfe40b32b
+    [tmr_detect] => 0|1661434361278
+    [tmr_reqNum] => 3
+    [BITRIX_SM_LAST_VISIT] => 25.08.2022 16:33:06
+)
+file_existsArray
+(
+    [WEB_FORM_ID] => 2
+    [RESULT_ID] => 15100
+    [formresult] => addok
+    [bxajaxid] => f6ec861aa764d4a3571d1f689bb15157
+    [AJAX_CALL] => Y
+    [roistat_is_need_listen_requests] => 0
+    [roistat_is_save_data_in_cookie] => 1
+    [PHPSESSID] => KPMF2RvmgdrGTOaNcOAtugAre2yhunaT
+    [BITRIX_SM_GUEST_ID] => 1087344
+    [tmr_lvid] => dea1a93e86564b3a2febcc96f3c35990
+    [tmr_lvidTS] => 1661434358385
+    [_ym_uid] => 1661434358408263046
+    [_ym_d] => 1661434358
+    [_ym_isad] => 2
+    [_ym_visorc] => w
+    [BX_USER_ID] => 5d4cc5dafdac4b0da6d6b030b0d068ca
+    [roistat_visit] => 367676
+    [roistat_first_visit] => 367676
+    [roistat_visit_cookie_expire] => 1209600
+    [_ga] => GA1.2.134390059.1661434359
+    [_gid] => GA1.2.172242083.1661434359
+    [_gat_gtag_UA_124170449_1] => 1
+    [roistat_cookies_to_resave] => roistat_ab,roistat_ab_submit,roistat_visit
+    [___dc] => 8f750e7f-7d85-4312-9257-43dcfe40b32b
+    [tmr_detect] => 0|1661434361278
+    [tmr_reqNum] => 3
+    [BITRIX_SM_LAST_VISIT] => 25.08.2022 16:33:13
+)
+file_exists
