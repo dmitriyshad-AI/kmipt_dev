@@ -1,4 +1,4 @@
-<?php if(count($arResult["PROPERTIES"]["PREPODAVATELI"]["VALUE"])>0&&$arResult["PROPERTIES"]["PREPODAVATELI"]["VALUE"]) {
+<?php if( is_array($arResult["PROPERTIES"]["PREPODAVATELI"]["VALUE"]) && count($arResult["PROPERTIES"]["PREPODAVATELI"]["VALUE"])>0 ) {
 
 // 	var_dump($arResult["PROPERTIES"]["PREPODAVATELI"]["VALUE"]);
 

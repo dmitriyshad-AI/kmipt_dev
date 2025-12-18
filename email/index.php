@@ -12,7 +12,7 @@ $APPLICATION->IncludeComponent(
 	"SHOW_VIEW_PAGE" => "N",
 	"SUCCESS_URL" => "/forms_ok_message/",
 	"WEB_FORM_ID" => "9",
-	"RESULT_ID" => $_REQUEST[RESULT_ID],
+	"RESULT_ID" => $_REQUEST["RESULT_ID"],
 	"SHOW_ANSWER_VALUE" => "N",
 	"SHOW_ADDITIONAL" => "N",
 	"SHOW_STATUS" => "Y",

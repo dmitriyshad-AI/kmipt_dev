@@ -176,5 +176,7 @@ $APPLICATION->IncludeComponent(
 
 </div>
 
+<script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
 </body>
 </html>

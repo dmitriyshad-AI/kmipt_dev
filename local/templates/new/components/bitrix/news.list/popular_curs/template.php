@@ -35,12 +35,11 @@
 					<span class="star"></span>
 					<div class="image">
 						<a href="<?echo $arItem["DETAIL_PAGE_URL"]?>">
-							<?php if(is_array($arItem["PREVIEW_PICTURE"])){?>
-							<img src="<?=$arItem["PREVIEW_PICTURE"]["SRC"]?>" alt="">
-							<?php }else{?>
-							<img src="<?=SITE_TEMPLATE_PATH?>/img/part.png" alt="">
-							<?php }?>							
-									
+							<?if( $arItem['DISPLAY_PROPERTIES']['ICON']['VALUE'] <> '' ) {
+								$img_resize=CFile::ResizeImageGet($arItem['DISPLAY_PROPERTIES']['ICON']['VALUE'], array('width' => 261, 'height' => 209),BX_RESIZE_IMAGE_PROPORTIONAL, true);
+								?>
+								<img src="<? echo $img_resize['src']; ?>" alt="">
+							<?}?>
 						</a>
 					</div>
 					<div class="txt">

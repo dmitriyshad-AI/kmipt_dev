@@ -1,4 +1,4 @@
-<?php if(count($arResult["PROPERTIES"]["UCHEBNUE_CENTRU"]["VALUE"])>0&&$arResult["PROPERTIES"]["UCHEBNUE_CENTRU"]["VALUE"]){
+<?php if( is_array($arResult["PROPERTIES"]["UCHEBNUE_CENTRU"]["VALUE"]) && count($arResult["PROPERTIES"]["UCHEBNUE_CENTRU"]["VALUE"])>0 ){
 
 	
 

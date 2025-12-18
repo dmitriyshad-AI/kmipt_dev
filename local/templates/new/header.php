@@ -118,7 +118,7 @@ _tmr.push({id: "3213773", type: "pageView", start: (new Date()).getTime()});
 
         $APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH . '/js/smartscroll.min.js');
 
-		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH . '/js/mangoRequest.js');
+		// $APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH . '/js/mangoRequest.js');
 
         $APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH . '/js/common.js');
 
@@ -209,7 +209,7 @@ if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, fal
 <noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3494141;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
 <!-- /Top.Mail.Ru counter -->
 
-<script async src="//widgets.mango-office.ru/site/30804"></script>
+<!--script async src="//widgets.mango-office.ru/site/30804"></script-->
 
         <?php $APPLICATION->ShowPanel(); ?>
         <div class="main">

@@ -18,8 +18,8 @@ foreach ($arResult['ITEMS'] as $key => $arItem)
 ?>
 					<div class="part"  id="<? echo $strMainID; ?>">
 						<div class="image">
-							<?if( $arItem['PREVIEW_PICTURE'] <> '' ) {
-								$img_resize=CFile::ResizeImageGet($arItem['PREVIEW_PICTURE']['ID'], array('width' => 261, 'height' => 209),BX_RESIZE_IMAGE_PROPORTIONAL, true);
+							<?if( $arItem['DISPLAY_PROPERTIES']['ICON']['VALUE'] <> '' ) {
+								$img_resize=CFile::ResizeImageGet($arItem['DISPLAY_PROPERTIES']['ICON']['VALUE'], array('width' => 261, 'height' => 209),BX_RESIZE_IMAGE_PROPORTIONAL, true);
 								?>
 								<a href="<? echo $arItem['DETAIL_PAGE_URL']; ?>">
 									<img src="<? echo $img_resize['src']; ?>" alt="">

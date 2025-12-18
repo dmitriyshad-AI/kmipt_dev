@@ -11,7 +11,6 @@ class AmoCRM {
 	private $redirect_uri = 'https://' . SITE_SERVER_NAME . '/amo-auth.php';
 	private $access_token = '';
 	
-	
 	function __construct(string $code = null) {
 		$this->code = $code;
 		$this->getToken();
@@ -101,7 +100,7 @@ class AmoCRM {
 			
 		} else {
 			
-			pr($response);
+			// pr($response);
 			
 		}
 		
@@ -180,31 +179,53 @@ class AmoCRM {
 					];
 				}
 				
-				$contact = [];
-				if( isset($form_data['NAME']) ) {
-					$contact['name'] = htmlspecialchars(trim($form_data['NAME']), ENT_QUOTES);
-				}
-				if( isset($form_data['PHONE']) ) {
-					$form_data['PHONE'] = str_replace([' ', '(', ')', '-'], '', htmlspecialchars(trim($form_data['PHONE']), ENT_QUOTES));
-					$contact['custom_fields_values'][] = [
-						'field_code' => 'PHONE',
-						'values' => [
-							[
-								'value' => $form_data['PHONE']
-							]
-						]
+				$text = '';
+				
+				$name  = isset($form_data['NAME'])  ? htmlspecialchars(trim($form_data['NAME']), ENT_QUOTES)  : null;
+				$phone = isset($form_data['PHONE']) ? str_replace([' ', '(', ')', '-'], '', htmlspecialchars(trim($form_data['PHONE']), ENT_QUOTES)) : null;
+				$email = isset($form_data['EMAIL']) && filter_var($form_data['EMAIL'], FILTER_VALIDATE_EMAIL) ? htmlspecialchars(trim($form_data['EMAIL']), ENT_QUOTES) : null;
+					
+				// Собираем текст заметки
+				if ($name) $text .= 'Имя: ' . $name . PHP_EOL;
+				if ($phone) $text .= 'Телефон: ' . $phone . PHP_EOL;
+				if ($email) $text .= 'Email: ' . $email . PHP_EOL;
+				
+				// Пытаемся найти существующий контакт
+				$contactId = $this->findContactByPhoneEmail($phone, $email);
+				$embeddedContacts = [];
+				
+				if ($contactId) { // Есть существующий контакт — привязываем сделку к нему
+					$embeddedContacts[] = [
+						'id' => $contactId
 					];
-				}
-				if( isset($form_data['EMAIL']) && filter_var($form_data['EMAIL'], FILTER_VALIDATE_EMAIL) ) {
-					$form_data['EMAIL'] = htmlspecialchars(trim($form_data['EMAIL']), ENT_QUOTES);
-					$contact['custom_fields_values'][] = [
-						'field_code' => 'EMAIL',
-						'values' => [
-							[
-								'value' => $form_data['EMAIL']
+				} else { // Контакта нет — создаём новый
+					$contact = [];
+				
+					if ($name) {
+						$contact['name'] = $name;
+					}
+				
+					if ($phone) {
+						$contact['custom_fields_values'][] = [
+							'field_code' => 'PHONE',
+							'values' => [
+								['value' => $phone]
 							]
-						]
-					];
+						];
+					}
+				
+					if ($email) {
+						$contact['custom_fields_values'][] = [
+							'field_code' => 'EMAIL',
+							'values' => [
+								['value' => $email]
+							]
+						];
+					}
+				
+					if (!empty($contact)) {
+						$embeddedContacts[] = $contact;
+					}
 				}
 				
 				$data = [
@@ -217,9 +238,7 @@ class AmoCRM {
 							'leads' => [
 								$lead
 							],
-							'contacts' => [
-								$contact
-							]
+							'contacts' => $embeddedContacts
 						],
 						'metadata' => [
 							'ip' => $this->getUserIP(),
@@ -235,11 +254,20 @@ class AmoCRM {
 				$response = $this->getContent('POST', $path, $data);
 				
 				if( isset($form_data['MESSAGE']) && $form_data['MESSAGE'] <> '' ) {
-					$lead_id = current(current($response['response']['_embedded']['unsorted'])['_embedded']['leads'])['id'];
-					$this->addNote($form_data['MESSAGE'], $lead_id);
+					$text .= 'Сообщение: ' . htmlspecialchars(trim($form_data['MESSAGE']), ENT_QUOTES) . PHP_EOL;
 				}
 				
-				pr($response);
+				$text .= PHP_EOL;
+				$text .= 'utm_source: ' . htmlspecialchars(trim($_COOKIE['utm_source']), ENT_QUOTES) . PHP_EOL;
+				$text .= 'utm_medium: ' . htmlspecialchars(trim($_COOKIE['utm_medium']), ENT_QUOTES) . PHP_EOL;
+				$text .= 'utm_campaign: ' . htmlspecialchars(trim($_COOKIE['utm_campaign']), ENT_QUOTES) . PHP_EOL;
+				$text .= 'utm_content: ' . htmlspecialchars(trim($_COOKIE['utm_content']), ENT_QUOTES) . PHP_EOL;
+				$text .= 'utm_term: ' . htmlspecialchars(trim($_COOKIE['utm_term']), ENT_QUOTES) . PHP_EOL;
+				
+				if( $text <> '' ) {
+					$lead_id = current(current($response['response']['_embedded']['unsorted'])['_embedded']['leads'])['id'];
+					$this->addNote($text, $lead_id);
+				}
 				
 				return $response;
 			}
@@ -247,6 +275,35 @@ class AmoCRM {
 		
 		return '';
 		
+	}
+	
+	private function findContactByPhoneEmail(?string $phone = null, ?string $email = null) {
+		
+		// Сначала ищем по телефону
+		if (!empty($phone)) {
+			$response = $this->getContent('GET', '/api/v4/contacts', [
+				'query' => $phone,
+				'limit' => 1,
+			]);
+			
+			if ( $response && $response['code'] == 200 && is_array($response['response']['_embedded']['contacts']) && !empty($response['response']['_embedded']['contacts'][0]['id']) ) {
+				return (int)$response['response']['_embedded']['contacts'][0]['id'];
+			}
+		}
+		
+		// Если по телефону не нашли – пробуем по email
+		if (!empty($email)) {
+			$response = $this->getContent('GET', '/api/v4/contacts', [
+				'query' => $email,
+				'limit' => 1,
+			]);
+			
+			if ( $response && $response['code'] == 200 && is_array($response['response']['_embedded']['contacts']) && !empty($response['response']['_embedded']['contacts'][0]['id']) ) {
+				return (int)$response['response']['_embedded']['contacts'][0]['id'];
+			}
+		}
+		
+		return null;
 	}
 	
 	public function addNote($text, $lead_id) {
@@ -264,7 +321,7 @@ class AmoCRM {
 		
 		$response = $this->getContent('POST', $path, $data);
 		
-		pr($response);
+		// pr($response);
 		
 		return $response;
 	}
@@ -396,17 +453,21 @@ function amoCRMrequest($WEB_FORM_ID, $RESULT_ID) {
 	$data = [
 		'FORM' => $arResult['NAME']
 	];
-	if( isset($arAnswer['NAME']) ) {
-		$data['NAME'] = current($arAnswer['NAME'])['USER_TEXT'];
+	if( isset($arAnswer['NAME']) || isset($arAnswer['name']) ) {
+		$field = $arAnswer['NAME'] ?? $arAnswer['name'];
+		$data['NAME'] = current($field)['USER_TEXT'];
 	}
-	if( isset($arAnswer['PHONE']) ) {
-		$data['PHONE'] = current($arAnswer['PHONE'])['USER_TEXT'];
+	if( isset($arAnswer['PHONE']) || isset($arAnswer['phone']) ) {
+		$field = $arAnswer['PHONE'] ?? $arAnswer['phone'];
+		$data['PHONE'] = current($field)['USER_TEXT'];
 	}
-	if( isset($arAnswer['EMAIL']) ) {
-		$data['EMAIL'] = current($arAnswer['EMAIL'])['USER_TEXT'];
+	if( isset($arAnswer['EMAIL']) || isset($arAnswer['email']) ) {
+		$field = $arAnswer['EMAIL'] ?? $arAnswer['email'];
+		$data['EMAIL'] = current($field)['USER_TEXT'];
 	}
-	if( isset($arAnswer['MESSAGE']) ) {
-		$data['MESSAGE'] = current($arAnswer['MESSAGE'])['USER_TEXT'];
+	if( isset($arAnswer['MESSAGE']) || isset($arAnswer['message']) ) {
+		$field = $arAnswer['MESSAGE'] ?? $arAnswer['message'];
+		$data['MESSAGE'] = current($field)['USER_TEXT'];
 	}
 	
 	$amoCRM->createUnsortedLead($data);
